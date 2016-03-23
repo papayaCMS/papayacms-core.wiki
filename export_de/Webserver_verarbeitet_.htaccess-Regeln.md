@@ -1,7 +1,3 @@
----
-title: Webserver verarbeitet .htaccess-Regeln
-permalink: /Webserver_verarbeitet_.htaccess-Regeln/
----
 
 papaya CMS wird mit einer standardisierten `.htaccess` -Datei ausgeliefert.
 
@@ -21,7 +17,7 @@ Für eine erste Übersicht ist die vollständige `.htaccess` -Datei im folgenden
 RewriteEngine On
 
 #remove session id
-RewriteRule ^/?sid[a-z]*([a-zA-Z0-9,-]{20,40})(/.*) $2 [QSA]
+RewriteRule ^/?sid[a-z]*([a-zA-Z0-9,-]{20,40})(.*) $2 [QSA]
 
 #admin pages
 RewriteCond %{REQUEST_FILENAME} !-d
@@ -61,7 +57,6 @@ FileETag none
 ~~~~
 
 Die Apache-Direktiven in der .htaccess-Datei
---------------------------------------------
 
 Mit der ersten Anweisung wird das Apachemodul `mod_rewrite` aktiviert. Andernfalls können keine Regeln definiert werden:
 
@@ -77,7 +72,7 @@ Wird die Session über die URL weitergegeben, entfernt die folgende Rewrite-Rege
 
 ~~~~ {.apache}
 #remove session id
-RewriteRule ^/?sid[a-z]*([a-zA-Z0-9,-]{20,40})(/.*) $2 [QSA]
+RewriteRule ^/?sid[a-z]*([a-zA-Z0-9,-]{20,40})(.*) $2 [QSA]
 ~~~~
 
 Die folgenden Rewrite-Bedingungen gelten für Requests aus dem Admin-Bereich:
@@ -149,7 +144,6 @@ In beiden Fällen wird der Querystring angehängt (QSA) und der Redirect beendet
 Die Bedeutung der einzelnen Felder ist in der folgenden Tabelle aufgeschlüsselt:
 
 |Feldname|Bedeutung|
-|--------|---------|
 |filename|Entspricht dem Dateinamensteil der angeforderten Ressource.|
 |categoryId|Optional: Eine numerische ID, die beispielsweise in der Kataloganwendung einer Katalog-ID entspricht.|
 |topicId|Numerische ID, die der Seiten-ID entspricht. Wenn diese ID weggelassen wird, stellt papaya CMS automatisch die Standardseite dar.|
@@ -204,5 +198,3 @@ Wenn das Apache-Modul `mod_headers` verfügbar ist, wird ein Cache-Control-Heade
 ~~~~
 
 Die Cache-Zeit wird dabei jeweils auf 2.592.000 Sekunden (30 Tage) gesetzt (max-age). Mit "public" wird darüber hinaus angegeben, dass die angeforderte Ressource durch alle Zwischenstationen im Cache vorgehalten werden darf. `pre-check` definiert einen Update-Intervall in Sekunden, in dem der Client eine Ressource aktualisieren muss. Eine Ressource wird dabei erst nach dem Update angezeigt, sodass der Nutzer im Client den Updatevorgang ggf. in Form eines Nachladens beobachten kann.
-
-[Kategorie:Wie sieht es unter der Haube aus?](export_de/Kategorie:Wie_sieht_es_unter_der_Haube_aus?.md)

@@ -1,7 +1,3 @@
----
-title: Eingabemasken für Inhaltsmodule definieren
-permalink: /Eingabemasken_für_Inhaltsmodule_definieren/
----
 
 Eingabemasken für Box- und Seitenmodule werden über ein assoziatives Array definiert. Die notwendige Funktionalität dazu erben die beiden Basisklassen `base_actionbox` und `base_content` von der gemeinsamen Elternklasse `base_plugin`. Um eigene Eingabefelder zu definieren, müssen Sie das Klassenattribut `$editFields` überladen. Die Ausgabe der Eingabemaske erledigt das System anschließend von selbst.
 
@@ -25,12 +21,11 @@ Im folgenden Listing wird die Struktur des Arrays `$editFields` aufgeführt:
 Die folgende Tabelle beschreibt die einzelnen Felder:
 
 |Feld|Bedeutung|
-|----|---------|
 |Feldtitel|Beschriftung des Feldes. Die Beschriftung wird in englischer Sprache eingegeben und durch das Phrasensystem von papaya CMS übersetzt.|
 |Testfunktion|Der Plausibilitätscheck, mit dem die Nutzereingabe überprüft wird.|
 |Pflichtfeld|"TRUE", wenn dieses Feld ausgefüllt werden muss, andernfalls "FALSE".|
-|Feldtyp|Typ des Eingabefeldes, beispielsweise einzeilige oder mehrzeilige Textfelder, siehe Tabelle "Feldtypen und ihre möglichen Parameter" in [Eingabemasken für Inhaltsmodule definieren](/Eingabemasken_für_Inhaltsmodule_definieren.md).|
-|Feldparameter|Je nach ausgewähltem Feldtyp können entsprechende Parameter eingefügt werden, siehe Tabelle "Feldtypen und ihre möglichen Parameter" in [Eingabemasken für Inhaltsmodule definieren](/Eingabemasken_für_Inhaltsmodule_definieren.md).|
+|Feldtyp|Typ des Eingabefeldes, beispielsweise einzeilige oder mehrzeilige Textfelder, siehe Tabelle "Feldtypen und ihre möglichen Parameter" in [Eingabemasken für Inhaltsmodule definieren](Eingabemasken_für_Inhaltsmodule_definieren.md).|
+|Feldparameter|Je nach ausgewähltem Feldtyp können entsprechende Parameter eingefügt werden, siehe Tabelle "Feldtypen und ihre möglichen Parameter" in [Eingabemasken für Inhaltsmodule definieren](Eingabemasken_für_Inhaltsmodule_definieren.md).|
 |Hilfstext|Dieser Hilfstext wird als title-Attribut im Glühbirnen-Icon dargestellt, das hinter die Feldbeschriftung gesetzt wird.|
 |Standardwert|Standardwert für dieses Feld. Die Standardwerte werden über die Methode `$this->setDefaultData()` in das Array `$this->data` geladen und stehen im Content-Modul zur Verfügung.|
 
@@ -55,19 +50,11 @@ $editFields = array(
 
 Jedes einzelne Feld im `$editFields` -Array besteht aus einem Schlüssel, das auf ein eingebettetes Array zeigt. Das eingebettete Array enthält die eigentliche Felddefinition. Neben diesen Schlüssel-Array-Paaren kann das Array auch einfache Strings enthalten. Die Strings werden in der Eingabemaske als Zwischenüberschriften dargestellt. Im obigen Listing stellt `Image` eine solche Zwischenüberschrift dar. Das Array aus dem obigen Listing würde ein Eingabeformular erzeugen, das folgendermaßen aussieht:
 
-<<<<<<< HEAD
-[miniatur|zentriert|1000px|Eingabemaske des Seitenmoduls „Kategorie with image“](/images/File:editFieldsExample.png)
-=======
-![File:EditFieldsExample.png](images/EditFieldsExample.png)
->>>>>>> a2efb5b3261d70ebc0ed214a6131387e209c4f80
-
-Feldtypen
----------
+![File: Eingabemaske des Seitenmoduls „Kategorie with image“](images/EditFieldsExample.png)
 
 In der folgenden Tabelle sind alle Feldtypen und ihre Parameter aufgelistet:
 
 |Feldtyp|Beschreibung|Parameter|
-|-------|------------|---------|
 |captcha|Dynamisches Bild für Captcha auswählen.|ID des dynamischen Bildes.|
 |checkbox|Checkbox ausgeben|Beschriftung der Checkbox.|
 |checkgroup|Eine Gruppe von Checkboxen für die Mehrfachauswahl.|Assoziatives Array, das den Titel sowie den Parameternamen der Checkboxen enthält, die als Gruppe zusammengefasst werden.|

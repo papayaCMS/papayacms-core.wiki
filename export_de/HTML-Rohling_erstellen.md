@@ -1,7 +1,3 @@
----
-title: HTML-Rohling erstellen
-permalink: /HTML-Rohling_erstellen/
----
 
 Wenn Sie vorher noch nie Templates für papaya CMS erstellt haben, sollten Sie zuerst einen HTML-Rohling erstellen und anschließend in das Template umbauen. Schreiben Sie also das HTML nicht sofort in ein XSLT-Template, wenn Sie zuerst ein passendes Design mit Layoutgrafiken und ansprechender CSS-Formatierung entwickeln möchten. Diese Herangehensweise bringt einige Vorteile mit sich:
 
@@ -364,4 +360,3 @@ Wenn Sie sich den Quellcode genauer betrachten, werden Sie einige Elemente erken
 
 Diese Elemente werden durch das CSS augeblendet, bleiben aber in Textbrowsern wie Lynx oder speziellen blindengerechten Browsern sichtbar.
 
-[Kategorie:Implementierungsphase: Webseitenvorlage erstellen](export_de/Kategorie:Implementierungsphase:_Webseitenvorlage_erstellen.md)

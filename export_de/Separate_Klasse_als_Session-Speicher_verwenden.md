@@ -1,7 +1,3 @@
----
-title: Separate Klasse als Session-Speicher verwenden
-permalink: /Separate_Klasse_als_Session-Speicher_verwenden/
----
 
 Für sehr umfangreiche Anwendungen bietet es sich an, Sessiondaten in einem separaten Objekt zu verwalten. Sie können mit Hilfe eines Singletons und statischen Methoden eine schlanke, leicht zu nutzende Klasse schreiben:
 
@@ -63,4 +59,3 @@ $value = my_app_options::getOptionExampleValue();
 ...
 ~~~~
 
-[Kategorie:POST/GET-Parameter lesen und Sessiondaten verwalten](export_de/Kategorie:POST/GET-Parameter_lesen_und_Sessiondaten_verwalten.md)

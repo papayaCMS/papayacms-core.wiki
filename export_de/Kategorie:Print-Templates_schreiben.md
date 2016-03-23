@@ -1,7 +1,3 @@
----
-title: Kategorie:Print-Templates schreiben
-permalink: Kategorie:Print-Templates_schreiben/
----
 
 Grundsätzlich ist es möglich, dass Sie im Header Ihrer HTML-Seiten eine CSS-Datei einbinden, die ein angepasstes CSS für die Druckausgabe enthält. Wenn Sie im `medium` -Attribut des `<link>` -Elements den Wert „print“ einfügen, werden die Angaben der eingebundenen CSS-Datei benutzt. Dies ist in der Druckvorschau der Seite erkennbar.
 
@@ -20,11 +16,10 @@ Wenn Sie Print-Templates erstellen, gehen Sie im Prinzip exakt so vor wie bei no
 Sowohl die Implementierungs- als auch die Installationsphase unterscheidet sich bei den Print-Templates von denen der Webseitenvorlage. Im Unterschied zu normalen Webseitenvorlagen müssen Sie Print-Templates so schreiben, dass eine druckfreundliche Ausgabe erzeugt wird. Wenn Sie Print-Templates installieren, müssen Sie auch einen anderen Ausgabefilter anlegen, damit die alternative, druckfreundliche Ausgabe dargestellt werden kann.
 
 Druckfreundliche Seitenausgabe erzeugen
----------------------------------------
 
 Um eine druckfreundliche Seitenausgabe zu erzeugen, müssen Sie folgende Punkte beachten:
 
-1.  Sie binden in der druckfreundlichen Seitenausgabe ein anderes CSS ein, siehe [Druckfreundliches CSS einbinden](/Druckfreundliches_CSS_einbinden.md).
-2.  Blenden Sie Boxen in der druckfreundlichen Seitenausgabe aus, siehe [Boxenausgabe unterdrücken](/Boxenausgabe_unterdrücken.md).
+1.  Sie binden in der druckfreundlichen Seitenausgabe ein anderes CSS ein, siehe [Druckfreundliches CSS einbinden](Druckfreundliches_CSS_einbinden.md).
+2.  Blenden Sie Boxen in der druckfreundlichen Seitenausgabe aus, siehe [Boxenausgabe unterdrücken](Boxenausgabe_unterdrücken.md).
 
 [Kategorie:Print-Templates erstellen](export_de/Kategorie:Print-Templates_erstellen.md)

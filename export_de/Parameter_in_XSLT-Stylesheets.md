@@ -1,7 +1,3 @@
----
-title: Parameter in XSLT-Stylesheets
-permalink: /Parameter_in_XSLT-Stylesheets/
----
 
 Der Ausgabefilter startet die XSLT-Stylesheetdatei standardmäßig mit einer Reihe von Parametern. Diese Parameter können Sie in Ihren XSLT-Templates benutzen, um bspw. den Hostnamen benutzen zu können. Die Parameter und ihre Bedeutung sind in der folgenden Tabelle aufgelistet:
 

@@ -1,17 +1,11 @@
----
-title: Das listview-Element
-permalink: /Das_listview-Element/
----
 
 Für fast alle Arten tabellarischer Darstellung wird die Listview verwendet.
 
 XML-Struktur
-------------
 
 Die Grundstruktur führt alle zur Verfügung stehenden Elemente und Attribute zur schnellen Übersicht auf.
 
 Content-Modell des <listitem>-Elements
---------------------------------------
 
 Die folgende Tabelle listet alle Attribute des `<listview>` -Elements auf:
 
@@ -35,7 +29,6 @@ Das Element <listview> enthält unmittelbar die folgenden Elemente:
 |status|Optionale Statuszeile, die unter die Listview eingeblendet werden kann.|
 
 Das Element <buttons>
----------------------
 
 Das Element `<buttons>` enthält Buttons für Paging oder sonstige Funktionen. Sollen die Buttons mittig ausgerichtet werden, dürfen sie nicht in `<left>` - oder `<right>` -Elemente gesetzt werden. Das Element `<buttons>` enthält folgende Elemente:
 
@@ -78,7 +71,6 @@ Die Elemente `<left>` und `<right>` besitzen keine Attribute. Beide Elemente ent
 |span|Falls eine Spaltenüberschriften über mehrere Inhaltsspalten geht, wird die Spaltenanzahl in diesem Attribut angegeben. Dieses Attribut entspricht dem `colspan` -Attribut in HTML-Tabellen (td).|
 
 Das Element <items> und die Unterelemente <listitem>
-----------------------------------------------------
 
 Das Element `<items>` enthält Zeilen der Liste der Listview in Form von `<listitem>` -Elementen. Das `<listitem>` -Element enthält den eigentlichen Inhalt in `<subitem>` -Elemente. Ein `<subitem>` entspricht einer Zelle in der Zeile. Die Attribute des <listitem>-Elements sind in der folgenden Tabelle aufgeschlüsselt:
 
@@ -103,12 +95,10 @@ Das Element `<items>` enthält Zeilen der Liste der Listview in Form von `<listi
 |title|Der Titel der Zeile.|
 
 Das Element <subitem>
----------------------
 
 Das Element `<subitem>` enthält den eigentlichen Inhalt der Liste. Ein `<subitem>` -Element steht für eine Zelle in der Listenzeile. Für jede Zelle nach dem Titelfeld muss ein subitem vorhanden sein. Die folgende Tabelle listet alle Attribute des `<subitem>` -Elements auf:
 
 |Attribut|Bedeutung|
-|--------|---------|
 |align|Ausrichtung der Zelle:
 
 1.  `left`: Zelleninhalt wird links ausgerichtet.
@@ -119,12 +109,9 @@ Das Element `<subitem>` enthält den eigentlichen Inhalt der Liste. Ein `<subite
 |wrap|Falls `wrap="nowrap"` angegeben wird, soll der Browser die Zeile nicht umbrechen.|
 
 „Tiled“-Ausgabe
----------------
 
 In der Anwendungen-Übersicht und der Iconliste wird die so genannte „Tiled“-Ausgabe verwendet. Alle Elemente werden nacheinander angeordnet. Wenn man das Browserfenster verkleinert, rutschen die Elemente nach, die gesamte Breite wird also genutzt und horizontales Scrolling ausgeschlossen. Auch braucht man sich über eine Verteilung der Elemente in Zeilen und Spalten keine Gedanken zu machen.
 
 Der Aufbau ist dementsprechend etwas anders:
 
 Der einzige Unterschied besteht darin, dass Listview das Attribut mode="tile" hat. Je nachdem, was man anzeigen möchte, kann man gut links mit Icons kombinieren, oder anderes HTML einfügen. Einige Angaben wie Menü, Status und Columns machen bei dieser Listenausgabe natürlich wenig Sinn.
-
-[Kategorie:Die einzelnen Komponenten im Detail](export_de/Kategorie:Die_einzelnen_Komponenten_im_Detail.md)

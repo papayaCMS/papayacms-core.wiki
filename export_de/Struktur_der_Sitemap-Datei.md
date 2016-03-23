@@ -1,7 +1,3 @@
----
-title: Struktur der Sitemap-Datei
-permalink: /Struktur_der_Sitemap-Datei/
----
 
 Die Sitemap-Datei ist sehr einfach aufgebaut. Das Wurzelelement ist `<urlset>`. Dieses Element kann beliebig viele `<url>` -Elemente enthalten, die alle die URL einer Webseite beschreiben. Ein `<url>` -Element wiederum besteht aus folgenden Elementen:
 

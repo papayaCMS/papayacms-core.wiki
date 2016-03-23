@@ -1,7 +1,3 @@
----
-title: Papaya CMS konfigurieren
-permalink: /Papaya_CMS_konfigurieren/
----
 
 Nachdem Sie die Programmdateien auf den Server kopiert haben, müssen Sie grundlegende Einstellungen in der Datei `conf.inc.php` konfigurieren. Zur Grundkonfiguration gehört bspw. die Datenbankverbindung. Sie finden die `conf.inc.php` im Basisverzeichnis von DocumentRoot. Falls Sie papaya CMS in ein Unterverzeichnis von DocumentRoot installiert haben, finden Sie die `conf.inc.php` im entsprechenden Unterverzeichnis.
 
@@ -27,4 +23,4 @@ In der folgenden Tabelle sind die Konfigurationsoptionen dargestellt, die Sie in
 |PAPAYA_DBG_DEVMODE|„TRUE“, wenn Debuginformationen ausgegeben werden sollen, andernfalls „FALSE“.|
 |PAPAYA_PATH_DATA|Absoluter Pfad zum Verzeichnis `papaya-data/`.|
 
-[Kategorie:papaya CMS installieren und konfigurieren](export_de/Kategorie:papaya_CMS_installieren_und_konfigurieren.md)
+[Kategorie:Papaya CMS installieren und konfigurieren](export_de/Kategorie:Papaya_CMS_installieren_und_konfigurieren.md)

@@ -1,10 +1,5 @@
----
-title: Verzeichnisstruktur
-permalink: /Verzeichnisstruktur/
----
 
 Verzeichnisstruktur der Templates
----------------------------------
 
 Die Templates für papaya CMS liegen im Verzeichnis `/papaya-data/templates/`. Jedes Template erhält dabei in diesem Verzeichnis ein eigenes Unterverzeichnis. In der Standarddistribution von papaya CMS befindet sich zurzeit ein Unterverzeichnis darin:
 
@@ -16,10 +11,10 @@ _functions/
 Enthält zahlreiche Standard-Templates zum Formatieren und Verarbeiten von Strings.
 
 _lang/
-Enthält XSLT-Templates, die für die Übersetzung von Phrasen in die aktuelle Content-Sprache benutzt werden. Weitere Templates dienen der sprachspezifischen Formatierung von Zahlen, Datumsangaben und Uhrzeiten. Das Verzeichnis enthält darüber hinaus noch einige XML-Dateien mit Standard-Übersetzungen für einige gängige Phrasen. Näheres zum Übersetzen von Phrasen erfahren Sie in [:Kategorie:Das Übersetzungsframework benutzen](/:export_de/Kategorie:Das_Übersetzungsframework_benutzen.md).
+Enthält XSLT-Templates, die für die Übersetzung von Phrasen in die aktuelle Content-Sprache benutzt werden. Weitere Templates dienen der sprachspezifischen Formatierung von Zahlen, Datumsangaben und Uhrzeiten. Das Verzeichnis enthält darüber hinaus noch einige XML-Dateien mit Standard-Übersetzungen für einige gängige Phrasen. Näheres zum Übersetzen von Phrasen erfahren Sie in [:Kategorie:Das Übersetzungsframework benutzen](export_de/Kategorie:Das_Übersetzungsframework_benutzen.md).
 
 feeds/
-Enthält die Seitentemplates für die Ausgabe von Feeds wie Atom oder RSS, siehe [:Kategorie:RSS-Feeds erstellen](/:export_de/Kategorie:RSS-Feeds_erstellen.md).
+Enthält die Seitentemplates für die Ausgabe von Feeds wie Atom oder RSS, siehe [Kategorie:RSS-Feeds erstellen](export_de/Kategorie:RSS-Feeds_erstellen.md).
 
 html/
 Enthält die Seiten- und Boxentemplates für die HTML-Ausgabe, die mit den Ansichten verknüpft werden.
@@ -40,7 +35,7 @@ html/modules/free/
 Enthält Boxen- und Seitentemplates für Module aus freien Paketen wie Forum, FAQ oder Quiz.
 
 pdf/
-Enthält die Seitentemplates für die PDF-Ausgabe, die mit den Ansichten verknüpft werden. Näheres zu PDF-Templates erfahren Sie in [:Kategorie:Vorlage für die PDF-Ausgabe erstellen](/:export_de/Kategorie:Vorlage_für_die_PDF-Ausgabe_erstellen.md).
+Enthält die Seitentemplates für die PDF-Ausgabe, die mit den Ansichten verknüpft werden. Näheres zu PDF-Templates erfahren Sie in [:Kategorie:Vorlage für die PDF-Ausgabe erstellen](export_de/Kategorie:Vorlage_für_die_PDF-Ausgabe_erstellen.md).
 
 pdf/base/
 Enthält das Standard-Stylesheet `tags.xsl`, das Inzeilige Elemente wie `<strong>` oder `<th>` in Elemente übersetzt, die durch den PDF-Ausgabefilter unterstützt werden.
@@ -49,7 +44,7 @@ pdf/files/
 Enthält die PDF-Datei, die als Vorlage für die PDF-Ausgabe genutzt wird.
 
 print/
-Enthält die Seitentemplates für die Print-Templates. Die mit diesen Templates erzeugten Seitenausgaben sind für den Ausdruck optimiert. Näheres dazu erfahren Sie in [:Kategorie:Print-Templates erstellen](/:export_de/Kategorie:Print-Templates_erstellen.md).
+Enthält die Seitentemplates für die Print-Templates. Die mit diesen Templates erzeugten Seitenausgaben sind für den Ausdruck optimiert. Näheres dazu erfahren Sie in [Kategorie:Print-Templates erstellen](export_de/Kategorie:Print-Templates_erstellen.md).
 
 Wenn Sie ein eigenes Template anlegen, müssen Sie folgende Dinge beachten:
 
@@ -59,7 +54,6 @@ Wenn Sie ein eigenes Template anlegen, müssen Sie folgende Dinge beachten:
 Der Grund für die Trennung von Template und Theme ist technisch bedingt. CSS-Dateien und Layoutgrafiken werden immer durch den Webserver ausgeliefert. Zu diesem Zweck müssen die Dateien jedoch immer im DocumentRoot liegen. Da man jedoch das Verzeichnis `/papaya-data/` optional auch außerhalb des DocumentRoot ablegen kann, könnte man die Themes nicht mehr erreichen. Aus diesem Grund wurde die Trennung eingeführt.
 
 Verzeichnisstruktur der Themes
-------------------------------
 
 Die Themes für papaya CMS liegen im Verzeichnis `papaya-themes/`. Jedes Theme wird dabei in einem eigenen Unterverzeichnis angelegt. So finden Sie in diesem Verzeichnis das Demo-Theme im Ordner `demo-theme/`. Das Demo-Theme hat folgende Verzeichnisstruktur:
 
@@ -86,7 +80,6 @@ Wenn Sie ein eigenes Theme erstellen möchten, erstellen Sie im Verzeichnis `pap
 Falls Sie Flash oder Java-Applets verwenden, die Layout-Funktionen erfüllen, können Sie natürlich zusätzliche Verzeichnisse anlegen und bspw. mit `flash/` oder `java/` benennen. In allen anderen Fällen sollten Sie solche multimedialen Inhalte mit der Mediendatenbank verwalten.
 
 Verzeichnis für clientseitige Scripte
--------------------------------------
 
 Clientseitige Scripte für papaya CMS werden im Verzeichnis `papaya-script/` gespeichert. Das Verzeichnis enthält dabei lediglich generische Scripte, die von verschiedenen Themes genutzt werden können. Sie ermöglichen unter anderem, die Vollbildansicht von Bildern in Popup-Fenstern zu öffnen. Spezielle Scripte, die auf bestimmte Template-Theme-Sets angepasst sind, sollten Sie daher im jeweiligen Theme-Verzeichnis unterbringen.
 

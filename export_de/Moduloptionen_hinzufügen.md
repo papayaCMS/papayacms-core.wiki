@@ -1,7 +1,3 @@
----
-title: Moduloptionen hinzufügen
-permalink: /Moduloptionen_hinzufügen/
----
 
 Alle von `base_plugin` abgeleiteten Module können ihre eigenen Konfigurationsoptionen mitbringen. Diese sind in einem Array im Klassenattribut `$pluginOptionFields` enthalten. Im Grunde ist dieses Array ähnlich strukturiert wie die `$editFields` bei Content-Modulen. Der Unterschied besteht darin, dass diese Optionen in der Modulverwaltung bearbeitet werden und innerhalb einer Installation nur einen Wert haben, also unabhängig von einzelnen Seiten immer gleich sind.
 
@@ -21,7 +17,7 @@ var $pluginOptionFields = array(
 
 Wenn Sie in der Modulverwaltung das entsprechende Modul auswählen, stehen Ihnen die Moduloptionen unter dem Reiter Optionen zur Verfügung:
 
-[miniatur|zentriert|1000px|Konfiguration von Moduloptionen im Backend](/images/File:moduloptionen-konfigurieren.png)
+![File: Konfiguration von Moduloptionen im Backend](images/Moduloptionen-konfigurieren.png)
 
 Und so greifen Sie auf den konfigurierten Wert im Modul zu:
 
