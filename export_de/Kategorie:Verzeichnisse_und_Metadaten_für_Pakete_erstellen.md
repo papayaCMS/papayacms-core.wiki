@@ -10,4 +10,4 @@ In diesem Abschnitt erfahren Sie folgendes:
 5.  Wie Sie die Tabellenstrukturdateien in der `modules.xml` referenzieren, siehe [Tabellen in modules.xml referenzieren](Tabellen_in_modules.xml_referenzieren.md).
 6.  Wie Sie die Anwendung als Paket ausliefern, siehe [Anwendung als Paket ausliefern](Anwendung_als_Paket_ausliefern.md).
 
-[Kategorie:Basismodule für papaya CMS programmieren](export_de/Kategorie:Basismodule_für_papaya_CMS_programmieren.md)
+[Kategorie:Basismodule für papaya CMS programmieren](Kategorie:Basismodule_für_papaya_CMS_programmieren.md)

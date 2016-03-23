@@ -5,4 +5,4 @@ Das folgende Klassendiagramm stellt alle Basisklassen vor, die Sie für eigene M
 
 ![File: Klassenstruktur papaya CMS](images/PapayaPluginsBaseSystem.png)
 
-[Kategorie:Entwickeln mit papaya CMS](export_de/Kategorie:Entwickeln_mit_papaya_CMS.md)
+[Kategorie:Entwickeln mit papaya CMS](Kategorie:Entwickeln_mit_papaya_CMS.md)

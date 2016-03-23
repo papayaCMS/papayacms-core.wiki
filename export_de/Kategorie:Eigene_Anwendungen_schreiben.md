@@ -10,4 +10,4 @@ Folgende Schritte sind notwendig um eine eigene Anwendung zu erstellen:
 
 Das im Folgenden beschriebene Beispielprogramm soll Sammlungen (Collections) einfacher Text- oder Bildbausteine (Stickers), verwalten und diese ausgeben können.
 
-[Kategorie:Module für das Backend programmieren](export_de/Kategorie:Module_für_das_Backend_programmieren.md)
+[Kategorie:Module für das Backend programmieren](Kategorie:Module_für_das_Backend_programmieren.md)
