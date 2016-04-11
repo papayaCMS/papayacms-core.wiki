@@ -1,7 +1,7 @@
 
 Wenn Sie immer alle Datensätze in einer Listview anzeigen, kann es schnell dazu führen, dass die Listview und damit die Lade- und Renderzeiten sehr lang werden. Sie können mit papaya CMS verhältnismäßig einfach ein Blättern in Listen realisieren.
 
-Das folgende Beispiel stellt vor, wie Sie eine Liste mit einem Paging-Control erweitern können. Dazu wird für die in [Kategorie:Eigene Anwendungen schreiben](export_de/Kategorie:Eigene_Anwendungen_schreiben.md) erstellte Liste von Stickern ein Paging-Control implementiert. Dadurch werden immer nur eine bestimmte Anzahl Sticker je Seite angezeigt.
+Das folgende Beispiel stellt vor, wie Sie eine Liste mit einem Paging-Control erweitern können.
 
 Um ein Paging-Control zu erstellen, gehen Sie wie folgt vor:
 
@@ -108,6 +108,7 @@ function getPagingButtons(
 In der folgenden Tabelle sind alle Parameter der Methode `getPagingButtons()` aus der Klasse `papaya_paging_buttons` aufgeschlüsselt:
 
 |Parameter|Bedeutung|
+|---------|---------|
 |`&$aOwner`|Basisobjekt|
 |`$baseParams`|Linkparameter|
 |`$offset`|Aktueller Offset für die Paginierung|
@@ -117,4 +118,3 @@ In der folgenden Tabelle sind alle Parameter der Methode `getPagingButtons()` au
 |`$paramName`|Name des Formularparameters, in dem der Offset-Wert für den aktuellen Abschnitt der Liste (Seite) festgehalten wird. Der Standardwert ist `offset`.|
 |`$buttonAlign`|Ausrichtung des Buttons. Standardwert ist `NULL`. Mögliche Werte sind `left`, `right`, `default`.|
 
-[Kategorie:Widgets für die Benutzeroberfläche einsetzen](export_de/Kategorie:Widgets_für_die_Benutzeroberfläche_einsetzen.md)

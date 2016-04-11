@@ -11,6 +11,7 @@ Most web applications use a database to load content from or to store data in. p
 
 The first step towards database support in a module package is to define the database table or tables you want to use. The table of planets we are using for our module only consists of two columns:
 
+-------------|---------------|---------
 `Column      | SQL data type | Remarks`
 `planet_id   | int           | Primary key to identify a planet`
 `planet_name | varchar(30)   | Name of the planet`
@@ -1462,4 +1463,4 @@ We're not interested in implementation details of the base class on this level, 
   }
 ~~~~
 
-And that's it. Before you try out the content module practically, don't forget to search for new modules in the papaya backend (because otherwise, the new connector module won't be found), and add some planets to the database table using your database administration tool. In the next tutorial, however, we're going to implement an administration class for this package in which we can add, delete, and modify planets. [Kategorie:Papaya CMS Entwicklung](export_de/Kategorie:Papaya_CMS_Entwicklung.md) [export_de/Kategorie:Entwickler](export_de/Kategorie:Entwickler.md)
+And that's it. Before you try out the content module practically, don't forget to search for new modules in the papaya backend (because otherwise, the new connector module won't be found), and add some planets to the database table using your database administration tool. In the next tutorial, however, we're going to implement an administration class for this package in which we can add, delete, and modify planets.

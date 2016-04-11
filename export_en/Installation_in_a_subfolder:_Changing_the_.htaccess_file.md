@@ -10,7 +10,7 @@ Alternativ - was auch der empfohlene Weg ist - können Sie den "**[papaya .htacc
 
 Das Tool ist unter <http://www.papaya-cms.com/htaccess-generator> verfügbar.
 
-[Kategorie:Papaya CMS installieren und konfigurieren](export_de/Kategorie:Papaya_CMS_installieren_und_konfigurieren.md) [en:Installation in a subfolder: Changing the .htaccess file](Installation_in_a_subfolder:_Changing_the_.htaccess_file.md)
+[Kategorie:Papaya CMS installieren und konfigurieren](export_de/Kategorie:Papaya_CMS_installieren_und_konfigurieren.md)
 
 papaya CMS contains an installation program that you can use via your browser. The installation program is located in the /papaya subdirectory and is called `install.php`. Enter *<http://www.your-domain.tld/papaya/install.php>* in your browser's address bar. Replace "your-domain" with your domain name and "tld" with the correct top level domain.
 
@@ -27,4 +27,3 @@ In the *Database Setup* section, the different steps are displayed as a numbered
 
 In the next step, you need to check the directories for the media database and for the website cache in the papaya CMS backend.
 
-[Category:Installing and configuring papaya CMS](export_en/Category:Installing_and_configuring_papaya_CMS.md) [de:Installation im Unterverzeichnis: .htaccess anpassen](export_de/Installation_im_Unterverzeichnis:_.htaccess_anpassen.md)
